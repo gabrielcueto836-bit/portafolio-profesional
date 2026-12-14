@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portafolio de Moisés Correa Orozco, editor de video enfocado en contenido para redes sociales.">
+  <meta name="theme-color" content="#040508">
+  <title>Inicio | Moisés Correa Orozco, Editor de Video</title>
+
+  <!-- Tipografías: Bricolage Grotesque (títulos) e Inter (texto) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Mini-script: activa las animaciones y recuerda si ya viste la precarga -->
+  <script>
+    document.documentElement.classList.add("js");
+    try { if (sessionStorage.getItem("visto")) document.documentElement.classList.add("volvio"); } catch (e) {}
+    setTimeout(function () { document.documentElement.classList.add("listo"); }, 5000);
+  </script>
+</head>
+<body>
+
+  <!-- Precarga (solo la primera vez que entras) -->
+  <div class="precarga" aria-hidden="true">
+    <span class="precarga-nombre">Portafolio · Moisés Correa</span>
+    <div class="precarga-numero"><span class="precarga-num">0</span><span>%</span></div>
+    <div class="precarga-barra"></div>
+  </div>
+
+  <!-- Cortina de transición entre páginas -->
+  <div class="cortina" aria-hidden="true"></div>
+
+  <!-- Cursor personalizado (solo se ve con mouse) -->
+  <div class="cursor-punto" aria-hidden="true"></div>
+  <div class="cursor-aro" aria-hidden="true"></div>
+
+  <!-- Barra de progreso de scroll -->
+  <div class="progreso" aria-hidden="true"></div>
+
+  <!-- Fondo animado con 3 fotos (decorativo) -->
+  <div class="fondo-slider" aria-hidden="true">
+    <div class="fondo-slide fondo-1"></div>
+    <div class="fondo-slide fondo-2"></div>
+    <div class="fondo-slide fondo-3"></div>
+  </div>
+
+  <!-- Encabezado y navegación principal -->
+  <header class="site-header">
+    <a href="index.html" class="logo notranslate" translate="no">PORTAFOLIO<span>.</span></a>
+
+    <nav aria-label="Navegación principal">
+      <ul>
+        <li><a href="index.html" aria-current="page">Inicio</a></li>
+        <li><a href="sobre-mi.html">Sobre mí</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <!-- Traductor: cambia toda la página entre español e inglés con Google Translate -->
+    <button class="btn-idioma notranslate" type="button" translate="no" aria-label="Translate to English" aria-pressed="false">EN</button>
+
+    <button class="btn-menu" type="button" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- Contenido principal -->
+  <main>
+
+    <!-- Presentación -->
+    <section class="hero" aria-labelledby="titulo-hero">
+      <canvas id="lineas" aria-hidden="true"></canvas>
+
+      <p class="hero-saludo reveal">Hola, soy</p>
+      <h1 id="titulo-hero">
+        <span class="linea hero-linea"><span style="--d:.05s">Moisés</span></span>
+        <span class="linea hero-linea"><span class="contorno" style="--d:.15s">Correa</span></span>
+        <span class="linea hero-linea"><span style="--d:.25s">Orozco</span></span>
+      </h1>
+
+      <p class="hero-rol reveal" style="--d:.2s">
+        Editor de video con un año de experiencia.
+        <span class="rotador notranslate" translate="no" data-en="videos that hold attention|subtitles that come alive|rhythm that hooks|content for social media" data-palabras="videos que retienen|subtítulos que animan|ritmo que engancha|contenido para redes">videos que retienen</span>.
+      </p>
+
+      <div class="botones reveal" style="--d:.3s">
+        <a class="btn" href="servicios.html"><span>Ver mis habilidades</span><span class="btn-flecha">→</span></a>
+        <button class="btn btn-fantasma btn-companero" type="button" data-abrir-companero aria-haspopup="dialog" aria-controls="panel-companero" aria-expanded="false">
+            <span class="mas" aria-hidden="true">+</span><span>Conoceme</span>
+          </button>
+      </div>
+
+      <p class="hero-pista" aria-hidden="true">Toca las líneas · mantén para explotar</p>
+      <div class="scroll-indicador" aria-hidden="true"><i></i>Scroll</div>
+    </section>
+
+    <!-- Cinta de habilidades -->
+    <div class="marquesina" aria-hidden="true">
+      <div class="marquesina-pista">
+        <span>CapCut <b>✦</b> Subtítulos dinámicos <b>✦</b> Ritmo audiovisual <b>✦</b> Audio y efectos <b>✦</b> Organización <b>✦</b> Python + IA <b>✦</b></span>
+        <span>CapCut <b>✦</b> Subtítulos dinámicos <b>✦</b> Ritmo audiovisual <b>✦</b> Audio y efectos <b>✦</b> Organización <b>✦</b> Python + IA <b>✦</b></span>
+      </div>
+    </div>
+
+    <!-- Presentación personal -->
+    <section class="seccion seccion-intro" aria-labelledby="titulo-intro">
+      <p class="etiqueta reveal" id="titulo-intro">Quién soy</p>
+      <p class="scrub" data-resaltar="dinámicas,atención,creatividad,disciplina">
+        Desde que descubrí la edición audiovisual me interesó transformar videos simples en piezas dinámicas capaces de captar la atención del público. Durante este tiempo he desarrollado disciplina, creatividad y una fuerte capacidad para aprender de manera autodidacta, mejorando constantemente mi técnica y mi flujo de trabajo.
+      </p>
+    </section>
+
+    <!-- Cifras -->
+    <section aria-label="Datos clave">
+      <div class="cifras">
+        <div class="cifra reveal">
+          <div class="cifra-numero"><span data-contar="1">0</span><small> año</small></div>
+          <p><strong>De experiencia</strong> editando para creadores y proyectos digitales.</p>
+        </div>
+        <div class="cifra reveal" style="--d:.1s">
+          <div class="cifra-numero"><span data-contar="3">0</span><small> redes</small></div>
+          <p><strong>TikTok, Instagram y YouTube Shorts</strong> listos para publicar.</p>
+        </div>
+        <div class="cifra reveal" style="--d:.2s">
+          <div class="cifra-numero"><span data-contar="7">0</span><small> skills</small></div>
+          <p><strong>De CapCut a Python + IA</strong> para trabajar más rápido.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galería de 4 imágenes -->
+    <section class="seccion" aria-labelledby="titulo-galeria">
+      <p class="etiqueta reveal">Lo que hago</p>
+      <h2 id="titulo-galeria"><span class="linea"><span>Mis capacidades</span></span></h2>
+
+      <div class="galeria">
+
+        <div class="reveal">
+          <figure class="galeria-item color-1" data-cursor="Ver">
+            <img src="edicion1.jpg" alt="Edición de video" width="600" height="375" loading="lazy">
+            <figcaption>Edición de video <small>01</small></figcaption>
+          </figure>
+        </div>
+
+        <div class="reveal" style="--d:.12s">
+          <figure class="galeria-item color-2" data-cursor="Ver">
+            <img src="edicion2.jpg" alt="Subtítulos dinámicos y animación de texto" width="600" height="375" loading="lazy">
+            <figcaption>Subtítulos dinámicos <small>02</small></figcaption>
+          </figure>
+        </div>
+
+        <div class="reveal">
+          <figure class="galeria-item color-3" data-cursor="Ver">
+            <img src="edicion3.jpg" alt="Sincronización de música, voz y efectos de sonido" width="600" height="375" loading="lazy">
+            <figcaption>Audio y ritmo <small>03</small></figcaption>
+          </figure>
+        </div>
+
+        <div class="reveal" style="--d:.12s">
+          <figure class="galeria-item color-4" data-cursor="Ver">
+            <img src="edicion4.jpg" alt="Organización de archivos y proyectos" width="600" height="375" loading="lazy">
+            <figcaption>Organización <small>04</small></figcaption>
+          </figure>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Invitación a contactar -->
+    <a class="cta" href="contacto.html" aria-label="Ir a la página de contacto">
+      <h2><span class="linea"><span>¿Creamos algo</span></span><span class="linea"><span><em>juntos?</em></span></span></h2>
+      <span class="cta-flecha" aria-hidden="true">→</span>
+    </a>
+
+  </main>
+
+  <!-- Panel con la información del compañero (se abre con un botón) -->
+  <div class="cajon-fondo" data-cerrar-companero></div>
+
+  <aside class="cajon" id="panel-companero" role="dialog" aria-modal="true" aria-labelledby="titulo-companero" aria-hidden="true">
+    <button class="cajon-cerrar" type="button" aria-label="Cerrar panel" data-cerrar-companero>✕</button>
+
+    <p class="etiqueta entra-item" style="--i:0">Síntesis curricular</p>
+    <h2 id="titulo-companero" class="entra-item" style="--i:1">Moisés Correa Orozco</h2>
+    <p class="cajon-rol entra-item" style="--i:2">Editor de Video · Creador de Contenido Audiovisual</p>
+
+    <p class="cajon-resumen entra-item" style="--i:3">
+      Un año transformando videos simples en piezas dinámicas para TikTok,
+      Instagram y YouTube Shorts.
+    </p>
+
+    <ul class="chips entra-item" style="--i:4">
+      <li>CapCut</li>
+      <li>Subtítulos dinámicos</li>
+      <li>Ritmo audiovisual</li>
+      <li>Audio y efectos</li>
+      <li>Organización</li>
+      <li>Python + IA</li>
+    </ul>
+
+    <dl class="datos-rapidos entra-item" style="--i:5">
+      <div><dt>Experiencia</dt><dd>1 año</dd></div>
+      <div><dt>Aspira a</dt><dd>Editor de Video</dd></div>
+      <div><dt>Disponibilidad</dt><dd>Tiempo completo o remoto</dd></div>
+    </dl>
+
+    <details class="entra-item" style="--i:6">
+      <summary>Mi historia</summary>
+      <p>
+        Empecé con proyectos personales y pequeños encargos, aprendiendo a
+        organizar material y construir un ritmo atractivo. Con la práctica
+        perfeccioné subtítulos, transiciones y edición en formato vertical.
+      </p>
+    </details>
+
+    <details class="entra-item" style="--i:7">
+      <summary>Experiencia profesional</summary>
+      <p>
+        Edición para creadores y proyectos digitales: cortes precisos,
+        limpieza del material, subtítulos dinámicos, ajustes de audio y
+        entregas puntuales con comunicación responsable.
+      </p>
+    </details>
+
+    <details class="entra-item" style="--i:8">
+      <summary>Logros</summary>
+      <p>
+        Un año de experiencia real como editor, con estilo propio y mejora
+        constante, además de integrar herramientas de IA para trabajar más rápido.
+      </p>
+    </details>
+
+    <details class="entra-item" style="--i:9">
+      <summary>Objetivo profesional</summary>
+      <p>
+        Formar parte de una empresa de edición audiovisual aportando
+        creatividad, compromiso y responsabilidad, y seguir creciendo junto a
+        un equipo con experiencia.
+      </p>
+    </details>
+  </aside>
+
+  <!-- Pie de página -->
+  <footer class="site-footer">
+    <div class="footer-fila">
+      <nav aria-label="Redes sociales">
+        <ul>
+          <li><a href="#" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="#" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="#" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          <li><a href="#" target="_blank" rel="noopener noreferrer">Behance</a></li>
+        </ul>
+      </nav>
+      <button class="btn-subir" type="button">Volver arriba ↑</button>
+    </div>
+    <p>&copy; 2026 Moisés Correa Orozco. Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- Contenedor oculto que usa el widget de Google Translate -->
+  <div id="google_translate_element" class="visualmente-oculto" translate="no"></div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

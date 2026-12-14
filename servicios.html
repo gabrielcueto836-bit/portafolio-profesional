@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Servicios de edición de video, subtítulos dinámicos, audio, organización de proyectos y automatización con Python e IA.">
+  <meta name="theme-color" content="#040508">
+  <title>Servicios | Portafolio</title>
+
+  <!-- Tipografías: Bricolage Grotesque (títulos) e Inter (texto) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Mini-script: activa las animaciones y recuerda si ya viste la precarga -->
+  <script>
+    document.documentElement.classList.add("js");
+    try { if (sessionStorage.getItem("visto")) document.documentElement.classList.add("volvio"); } catch (e) {}
+    setTimeout(function () { document.documentElement.classList.add("listo"); }, 5000);
+  </script>
+</head>
+<body>
+
+  <!-- Precarga (solo la primera vez que entras) -->
+  <div class="precarga" aria-hidden="true">
+    <span class="precarga-nombre">Portafolio · Moisés Correa</span>
+    <div class="precarga-numero"><span class="precarga-num">0</span><span>%</span></div>
+    <div class="precarga-barra"></div>
+  </div>
+
+  <!-- Cortina de transición entre páginas -->
+  <div class="cortina" aria-hidden="true"></div>
+
+  <!-- Cursor personalizado (solo se ve con mouse) -->
+  <div class="cursor-punto" aria-hidden="true"></div>
+  <div class="cursor-aro" aria-hidden="true"></div>
+
+  <!-- Barra de progreso de scroll -->
+  <div class="progreso" aria-hidden="true"></div>
+
+  <!-- Fondo animado con 3 fotos (decorativo) -->
+  <div class="fondo-slider" aria-hidden="true">
+    <div class="fondo-slide fondo-1"></div>
+    <div class="fondo-slide fondo-2"></div>
+    <div class="fondo-slide fondo-3"></div>
+  </div>
+
+  <!-- Encabezado y navegación principal -->
+  <header class="site-header">
+    <a href="index.html" class="logo notranslate" translate="no">PORTAFOLIO<span>.</span></a>
+
+    <nav aria-label="Navegación principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="sobre-mi.html">Sobre mí</a></li>
+        <li><a href="servicios.html" aria-current="page">Servicios</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <!-- Traductor: cambia toda la página entre español e inglés con Google Translate -->
+    <button class="btn-idioma notranslate" type="button" translate="no" aria-label="Translate to English" aria-pressed="false">EN</button>
+
+    <button class="btn-menu" type="button" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- Contenido principal -->
+  <main>
+
+    <header class="pagina-titulo">
+      <p class="etiqueta reveal">Servicios</p>
+      <h1 id="titulo-servicios"><span class="linea hero-linea"><span>Mis</span></span><span class="linea hero-linea"><span class="contorno" style="--d:.12s">habilidades</span></span></h1>
+    </header>
+
+    <section aria-labelledby="titulo-servicios">
+      <div class="servicios-lista">
+
+        <div class="reveal">
+          <article class="servicio">
+            <span class="servicio-num">01 / 07</span>
+            <h2>CapCut</h2>
+            <p>Realizo edición de video en CapCut.</p>
+            <div class="servicio-img"><img src="preview.webp" alt="Línea de tiempo de edición de video" width="600" height="400" loading="lazy"></div>
+          </article>
+        </div>
+
+        <div class="reveal" style="--d:0.0s">
+          <article class="servicio">
+            <span class="servicio-num">02 / 07</span>
+            <h2>Animación</h2>
+            <p>Realizo subtítulos dinámicos y animación de texto.</p>
+            <div class="servicio-img"><img src="preview2.webp" alt="Video vertical con subtítulos animados" width="600" height="400" loading="lazy"></div>
+          </article>
+        </div>
+
+        <div class="reveal">
+          <article class="servicio">
+            <span class="servicio-num">03 / 07</span>
+            <h2>Ritmo audiovisual</h2>
+            <p>Creo contenido con ritmo audiovisual de alta retención.</p>
+            <div class="servicio-img"><img src="preview3.webp" alt="Gráfica de retención del espectador" width="600" height="400" loading="lazy"></div>
+          </article>
+        </div>
+
+        <div class="reveal" style="--d:0.0s">
+          <article class="servicio">
+            <span class="servicio-num">04 / 07</span>
+            <h2>Audio y efectos</h2>
+            <p>Sincronizo música, voz y efectos de sonido.</p>
+            <div class="servicio-img"><img src="preview4.webp" alt="Pistas de audio sincronizadas" width="600" height="400" loading="lazy"></div>
+          </article>
+        </div>
+
+        <div class="reveal">
+          <article class="servicio">
+            <span class="servicio-num">05 / 07</span>
+            <h2>Organización</h2>
+            <p>Organizo archivos y proyectos de forma clara y ordenada.</p>
+            <div class="servicio-img"><img src="preview5.webp" alt="Carpetas de proyecto organizadas" width="600" height="400" loading="lazy"></div>
+          </article>
+        </div>
+
+        <div class="reveal" style="--d:0.0s">
+          <article class="servicio">
+            <span class="servicio-num">06 / 07</span>
+            <h2>Programación</h2>
+            <p>Conocimientos básicos de Python e inteligencia artificial aplicada a la productividad.</p>
+            <div class="servicio-img"><img src="preview6.webp" alt="Código Python junto a un icono de inteligencia artificial" width="600" height="400" loading="lazy"></div>
+          </article>
+        </div>
+
+        <div class="reveal">
+          <article class="servicio">
+            <span class="servicio-num">07 / 07</span>
+            <h2>Adaptación</h2>
+            <p>Aprendizaje rápido y adaptación a nuevos estilos de edición.</p>
+            <div class="servicio-img"><img src="preview7.webp" alt="Distintos estilos de edición de video" width="600" height="400" loading="lazy"></div>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <a class="cta" href="contacto.html" aria-label="Ir a la página de contacto">
+      <h2><span class="linea"><span>Hablemos de</span></span><span class="linea"><span><em>tu video</em></span></span></h2>
+      <span class="cta-flecha" aria-hidden="true">→</span>
+    </a>
+
+  </main>
+
+  <!-- Pie de página -->
+  <footer class="site-footer">
+    <div class="footer-fila">
+      <nav aria-label="Redes sociales">
+        <ul>
+          <li><a href="#" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="#" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="#" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          <li><a href="#" target="_blank" rel="noopener noreferrer">Behance</a></li>
+        </ul>
+      </nav>
+      <button class="btn-subir" type="button">Volver arriba ↑</button>
+    </div>
+    <p>&copy; 2026 Michael. Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- Contenedor oculto que usa el widget de Google Translate -->
+  <div id="google_translate_element" class="visualmente-oculto" translate="no"></div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

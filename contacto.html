@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contacta a Moisés Correa Orozco para cotizar la edición de tus videos para redes sociales.">
+  <meta name="theme-color" content="#040508">
+  <title>Contacto | Moisés Correa Orozco, Editor de Video</title>
+
+  <!-- Tipografías: Bricolage Grotesque (títulos) e Inter (texto) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Mini-script: activa las animaciones y recuerda si ya viste la precarga -->
+  <script>
+    document.documentElement.classList.add("js");
+    try { if (sessionStorage.getItem("visto")) document.documentElement.classList.add("volvio"); } catch (e) {}
+    setTimeout(function () { document.documentElement.classList.add("listo"); }, 5000);
+  </script>
+</head>
+<body>
+
+  <!-- Precarga (solo la primera vez que entras) -->
+  <div class="precarga" aria-hidden="true">
+    <span class="precarga-nombre">Portafolio · Moisés Correa</span>
+    <div class="precarga-numero"><span class="precarga-num">0</span><span>%</span></div>
+    <div class="precarga-barra"></div>
+  </div>
+
+  <!-- Cortina de transición entre páginas -->
+  <div class="cortina" aria-hidden="true"></div>
+
+  <!-- Cursor personalizado (solo se ve con mouse) -->
+  <div class="cursor-punto" aria-hidden="true"></div>
+  <div class="cursor-aro" aria-hidden="true"></div>
+
+  <!-- Barra de progreso de scroll -->
+  <div class="progreso" aria-hidden="true"></div>
+
+  <!-- Fondo animado con 3 fotos (decorativo) -->
+  <div class="fondo-slider" aria-hidden="true">
+    <div class="fondo-slide fondo-1"></div>
+    <div class="fondo-slide fondo-2"></div>
+    <div class="fondo-slide fondo-3"></div>
+  </div>
+
+  <!-- Encabezado y navegación principal -->
+  <header class="site-header">
+    <a href="index.html" class="logo notranslate" translate="no">PORTAFOLIO<span>.</span></a>
+
+    <nav aria-label="Navegación principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="sobre-mi.html">Sobre mí</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+      </ul>
+    </nav>
+
+    <!-- Traductor: cambia toda la página entre español e inglés con Google Translate -->
+    <button class="btn-idioma notranslate" type="button" translate="no" aria-label="Translate to English" aria-pressed="false">EN</button>
+
+    <button class="btn-menu" type="button" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- Contenido principal -->
+  <main>
+
+    <!-- Datos de contacto -->
+    <section class="datos-contacto pagina-titulo" aria-labelledby="titulo-datos">
+      <p class="disponible reveal">Disponible · Tiempo completo o remoto</p>
+      <h1 id="titulo-datos" style="font-size:clamp(2.6rem,8vw,7rem);margin-bottom:50px">
+        <span class="linea hero-linea"><span>Escríbeme</span></span>
+        <span class="linea hero-linea"><span class="contorno" style="--d:.12s">directamente</span></span>
+      </h1>
+
+      <address>
+        <p class="etiqueta reveal">Correo electrónico</p>
+        <p class="correo-grande reveal">
+          <a href="mailto:Correaorozcomoises@gmail.com">Correaorozcomoises@gmail.com</a>
+        </p>
+
+        <p class="etiqueta reveal">Teléfono / WhatsApp</p>
+        <p class="telefono reveal">
+          <a href="tel:+573128977643">+57 312 8977643</a>
+        </p>
+      </address>
+    </section>
+
+    <!-- Redes sociales -->
+    <section class="seccion" style="padding-top:20px" aria-labelledby="titulo-redes">
+      <h2 id="titulo-redes"><span class="linea"><span>Sígueme en redes</span></span></h2>
+
+      <nav aria-label="Redes sociales">
+        <ul class="redes">
+          <li class="reveal"><a href="https://t.me/Moisesedit" target="_blank" rel="noopener noreferrer">Telegram <span aria-hidden="true">→</span></a></li>
+        </ul>
+      </nav>
+    </section>
+
+  </main>
+
+  <!-- Pie de página -->
+  <footer class="site-footer">
+    <div class="footer-fila">
+      <nav aria-label="Redes sociales">
+        <ul>
+          <li><a href="https://t.me/Moisesedit" target="_blank" rel="noopener noreferrer">Telegram</a></li>
+
+        </ul>
+      </nav>
+      <button class="btn-subir" type="button">Volver arriba ↑</button>
+    </div>
+    <p>&copy; 2026 Moisés Correa Orozco. Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- Contenedor oculto que usa el widget de Google Translate -->
+  <div id="google_translate_element" class="visualmente-oculto" translate="no"></div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
